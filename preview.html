@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latón — design system preview</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+  :root{
+    --emerald-900:#0B1512; --emerald-800:#0F1E19; --emerald-700:#16362B; --emerald-600:#1E4638;
+    --brass:#C6A15E; --brass-light:#D8BC85; --brass-dark:#9A7736;
+    --ivory:#F5F0E6; --ivory-2:#EDE6D6; --ink:#14231E; --sage:#B7C4BB; --muted:#5C6862;
+    --success:#5FD08A; --line:rgba(198,161,94,.22);
+    --serif:"Cormorant Garamond",Didot,Georgia,serif;
+    --sans:"Outfit",Inter,system-ui,sans-serif;
+    --mono:"JetBrains Mono","SF Mono",monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--emerald-800);color:var(--ivory);font-family:var(--sans);line-height:1.6;padding:48px 24px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:940px;margin:0 auto}
+  .k{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-light)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,8vw,84px);line-height:1;margin:14px 0 8px}
+  h1 em{font-style:italic;color:var(--brass-light)}
+  .lead{color:var(--sage);font-size:18px;max-width:54ch;margin-bottom:8px}
+  h2{font-family:var(--serif);font-weight:400;font-size:30px;margin:56px 0 20px;border-top:1px solid var(--line);padding-top:26px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+  .sw{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .sw .chip{height:88px}
+  .sw .meta{padding:10px 12px;background:var(--emerald-700)}
+  .sw .nm{font-size:13px;font-weight:500}
+  .sw .hex{font-family:var(--mono);font-size:11px;color:var(--sage)}
+  .type-row{display:flex;flex-direction:column;gap:6px;margin-bottom:26px}
+  .type-row .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .btn{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:13px 22px;border-radius:8px;border:none;cursor:pointer}
+  .btn-p{background:var(--brass);color:var(--emerald-800)}
+  .btn-s{background:var(--emerald-600);color:var(--ivory);border:1px solid var(--line)}
+  .btn-g{background:transparent;color:var(--sage);border:1px solid var(--line)}
+  .card{background:var(--emerald-700);border:1px solid var(--line);border-radius:16px;padding:24px;max-width:360px}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:8px}
+  .card p{color:var(--sage);font-size:14px;margin-bottom:16px}
+  .pill{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ivory);background:rgba(198,161,94,.14);border:1px solid var(--brass);border-radius:999px;padding:7px 14px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--brass)}
+  footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="k">Design system · open source</div>
+  <h1>Latón<em>.</em></h1>
+  <p class="lead">Lujo silencioso: esmeralda oscuro, acento de latón, serif editorial. Un preset portable para cualquier producto.</p>
+  <div class="pill" style="margin-top:14px"><span class="dot"></span> Emerald + Brass · Cormorant Garamond</div>
+
+  <h2>Paleta</h2>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#0F1E19"></div><div class="meta"><div class="nm">Emerald 800</div><div class="hex">#0F1E19</div></div></div>
+    <div class="sw"><div class="chip" style="background:#16362B"></div><div class="meta"><div class="nm">Emerald 700</div><div class="hex">#16362B</div></div></div>
+    <div class="sw"><div class="chip" style="background:#1E4638"></div><div class="meta"><div class="nm">Emerald 600</div><div class="hex">#1E4638</div></div></div>
+    <div class="sw"><div class="chip" style="background:#C6A15E"></div><div class="meta"><div class="nm">Brass</div><div class="hex">#C6A15E</div></div></div>
+    <div class="sw"><div class="chip" style="background:#D8BC85"></div><div class="meta"><div class="nm">Brass light</div><div class="hex">#D8BC85</div></div></div>
+    <div class="sw"><div class="chip" style="background:#F5F0E6"></div><div class="meta"><div class="nm">Ivory</div><div class="hex">#F5F0E6</div></div></div>
+    <div class="sw"><div class="chip" style="background:#B7C4BB"></div><div class="meta"><div class="nm">Sage</div><div class="hex">#B7C4BB</div></div></div>
+    <div class="sw"><div class="chip" style="background:#5FD08A"></div><div class="meta"><div class="nm">Success</div><div class="hex">#5FD08A</div></div></div>
+  </div>
+
+  <h2>Tipografía</h2>
+  <div class="type-row"><span class="lbl">Serif · Cormorant Garamond — display</span><span style="font-family:var(--serif);font-size:44px">Tus propiedades, siempre llenas.</span></div>
+  <div class="type-row"><span class="lbl">Sans · Outfit — body</span><span style="font-size:18px;color:var(--sage)">Un agente que crea, publica y mide — tú apruebas una vez por semana.</span></div>
+  <div class="type-row"><span class="lbl">Mono · JetBrains Mono — data/labels</span><span style="font-family:var(--mono);font-size:14px;color:var(--brass-light)">RESERVA DIRECTA · +34% · 12 MIN/SEM</span></div>
+
+  <h2>Componentes</h2>
+  <div class="btns" style="margin-bottom:26px">
+    <button class="btn btn-p">Botón primario</button>
+    <button class="btn btn-s">Secundario</button>
+    <button class="btn btn-g">Ghost</button>
+  </div>
+  <div class="card">
+    <div class="k" style="color:var(--brass)">Piloto</div>
+    <h3>7 días, una propiedad.</h3>
+    <p>Calendario + piezas publicadas + reporte. Sin contrato.</p>
+    <button class="btn btn-p">Arrancar</button>
+  </div>
+
+  <footer>Latón · MIT · úsalo en cualquier proyecto — <span style="color:var(--brass)">npx shadcn@latest add &lt;registry-url&gt;</span></footer>
+</div>
+</body>
+</html>

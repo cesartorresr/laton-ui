@@ -1,0 +1,111 @@
+/* ============================================================
+   Latón — design tokens (shadcn/ui compatible)
+   Dark emerald + brass, editorial serif. Quiet luxury.
+   Paste into app/globals.css. Works with Tailwind v4 + shadcn.
+   ============================================================ */
+
+:root {
+  --radius: 0.9rem;
+
+  /* Light surface (ivory) */
+  --background: #f5f0e6;
+  --foreground: #14231e;
+  --card: #fbf8f1;
+  --card-foreground: #14231e;
+  --popover: #fbf8f1;
+  --popover-foreground: #14231e;
+  --primary: #9a7736;            /* brass-dark reads better on light */
+  --primary-foreground: #f5f0e6;
+  --secondary: #e4ddcb;
+  --secondary-foreground: #14231e;
+  --muted: #e9e2d2;
+  --muted-foreground: #5c6862;
+  --accent: #16362b;             /* emerald pop */
+  --accent-foreground: #f5f0e6;
+  --destructive: #c2603f;
+  --destructive-foreground: #ffffff;
+  --border: #dcd3bf;
+  --input: #dcd3bf;
+  --ring: #c6a15e;
+
+  /* Brand extras (non-shadcn, use directly) */
+  --brand-emerald: #16362b;
+  --brand-brass: #c6a15e;
+  --brand-brass-light: #d8bc85;
+  --brand-ivory: #f5f0e6;
+  --brand-sage: #b7c4bb;
+  --brand-success: #5fd08a;
+
+  /* Charts */
+  --chart-1: #c6a15e;
+  --chart-2: #16362b;
+  --chart-3: #b7c4bb;
+  --chart-4: #d8bc85;
+  --chart-5: #5fd08a;
+
+  /* Fonts */
+  --font-serif: "Cormorant Garamond", "Didot", "Bodoni 72", Georgia, serif;
+  --font-sans: "Outfit", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+}
+
+.dark {
+  /* Dark surface (emerald) — the signature look */
+  --background: #0f1e19;
+  --foreground: #f5f0e6;
+  --card: #16362b;
+  --card-foreground: #f5f0e6;
+  --popover: #16362b;
+  --popover-foreground: #f5f0e6;
+  --primary: #c6a15e;            /* brass */
+  --primary-foreground: #0f1e19;
+  --secondary: #1e4638;
+  --secondary-foreground: #f5f0e6;
+  --muted: #1e4638;
+  --muted-foreground: #b7c4bb;
+  --accent: #1e4638;
+  --accent-foreground: #f5f0e6;
+  --destructive: #cf8f7f;
+  --destructive-foreground: #0f1e19;
+  --border: #2e4a3c;
+  --input: #2e4a3c;
+  --ring: #c6a15e;
+
+  --chart-1: #d8bc85;
+  --chart-2: #b7c4bb;
+  --chart-3: #c6a15e;
+  --chart-4: #5fd08a;
+  --chart-5: #1e4638;
+}
+
+/* Tailwind v4 — expose tokens as utilities (shadcn @theme inline pattern) */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand-emerald: var(--brand-emerald);
+  --color-brand-brass: var(--brand-brass);
+  --color-brand-sage: var(--brand-sage);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
